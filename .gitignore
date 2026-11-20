@@ -49,3 +49,5 @@ landing_test/
 next-env.d.ts
 
 /generated/prisma
+.env.keys
+!.env.local
