@@ -1,4 +1,7 @@
 {
+  "home": {
+    "design_system_cta": "Ir al Design System"
+  },
   "common": {
     "save": "Guardar",
     "cancel": "Cancelar",

@@ -1,4 +1,7 @@
 {
+  "home": {
+    "design_system_cta": "Go to Design System"
+  },
   "common": {
     "save": "Save",
     "cancel": "Cancel",
